@@ -1,8 +1,5 @@
 # Labelmaker — agent instructions
 
-Use ASD-STE100 Simplified Technical English for user reports, pull requests,
-comments, and other written project communication.
-
 ## MakeID intellectual property
 
 - Do not use MakeID's trademarks, logos, or other company intellectual property
