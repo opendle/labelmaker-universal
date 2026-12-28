@@ -5,5 +5,13 @@
     "rootDir": "src"
   },
   "include": ["src/**/*.ts"],
-  "exclude": ["src/**/*.test.ts"]
+  "exclude": ["src/**/*.test.ts"],
+  "references": [
+    {
+      "path": "../domain"
+    },
+    {
+      "path": "../printing"
+    }
+  ]
 }
